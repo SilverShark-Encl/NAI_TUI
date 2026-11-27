@@ -1,0 +1,38 @@
+# Local state and secrets
+.Data/
+Data/
+data/
+outputs/
+.env
+.env.*
+*.local.json
+*.key
+*.pem
+id_ed25519*
+id_rsa*
+# Build and package output
+build/
+build-*/
+cmake-build-*/
+.build-tools/
+.publish/
+dist/
+*.tar.gz
+*.zip
+*.so
+*.so.*
+*.o
+*.a
+# Model checkpoints and local media
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.db
+*.sqlite
+*.sqlite3
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/

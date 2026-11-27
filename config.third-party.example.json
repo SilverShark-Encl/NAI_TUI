@@ -1,0 +1,10 @@
+{
+  "image_url": "https://your-provider.example/ai/generate-image",
+  "request_format": "json",
+  "proxy": "http://127.0.0.1:7890",
+  "model": "nai-diffusion-5-full",
+  "output_dir": ".Data/outputs",
+  "timeout_seconds": 180,
+  "preview": "auto",
+  "data_dir": ".Data/data"
+}
